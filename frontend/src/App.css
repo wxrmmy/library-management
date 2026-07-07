@@ -1,0 +1,68 @@
+/* Checkout Form Enhancements */
+.form-note {
+  color: #7f8c8d;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.due-note {
+  display: block;
+  margin-top: 10px;
+  color: #27ae60;
+  font-weight: 500;
+}
+
+/* Form Input Improvements */
+.form-input {
+  flex: 1;
+  min-width: 250px;
+  padding: 12px 15px;
+  border: 2px solid #e1e5e9;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+  outline: none;
+}
+
+/* Responsive Form */
+@media (max-width: 600px) {
+  .form-row {
+    flex-direction: column;
+  }
+  .form-input {
+    min-width: 100%;
+  }
+}
+h1{
+  color: black;
+}
+body { background: lightpink;}
+header { background: lightpink;}
+.book-card { background: lightpink;}
+.due-info {
+  background: #e8f5e8;
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 10px;
+  border-left: 4px solid #27ae60;
+}
+
+.days-counter {
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-top: 5px;
+}
+
+.days-counter:not(.overdue) {
+  color: #27ae60;
+}
+
+.days-counter.overdue {
+  color: #e74c3c;
+  animation: pulse 1.5s infinite;
+}
